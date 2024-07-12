@@ -1,0 +1,2 @@
+* [ScoreScount Figma design](https://www.figma.com/design/499BGrIYN7O3YClxj9nLc3/ScoreScout?node-id=0-1&t=OTaCwOHH20nMAAlL-0)
+* [InnotableTennis Figma design](https://www.figma.com/design/xIRYM7BFcV15q4hXwSEfop/TableTennis?t=OhL1LMQhqotPiFSr-0)
